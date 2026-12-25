@@ -62,6 +62,21 @@ The demo adds Coke, Pepsi, and Water, then:
 5. Inserts a quarter
 6. Dispenses Water and returns 15 cents as change
 
+## State Transitions
+
+```text
+Idle
+  -> ItemSelected when a stocked item is selected
+ItemSelected
+  -> HasMoney when inserted coins cover the item price
+  -> Idle when the transaction is refunded
+HasMoney
+  -> Dispensing while the item is delivered
+  -> Idle after change is returned
+Dispensing
+  -> Idle after reset
+```
+
 ## Extend the Design
 
 The implementation can be extended with thread-safe inventory access, persistence, multiple currency denominations, exact-change handling, cancellation/refund transitions, product restocking APIs, or a user interface.
