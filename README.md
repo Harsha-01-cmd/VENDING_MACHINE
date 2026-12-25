@@ -25,6 +25,8 @@ The system separates product data, inventory operations, machine orchestration, 
 
 The machine uses the **State pattern** for `IdleState`, `ItemSelectedState`, `HasMoneyState`, and `DispensingState`. `VendingMachine` acts as the context and delegates operations to the active state, keeping transition rules close to the behavior they control.
 
+A PlantUML class diagram is available in [`diagrams/vendingmachine-class-diagram-light.puml`](src/main/java/vendingmachine/diagrams/vendingmachine-class-diagram-light.puml).
+
 ## Requirements
 
 - Java 17 or later
