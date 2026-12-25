@@ -30,6 +30,10 @@ public class VendingMachine {
         return item;
     }
 
+    public void restockItem(String code, int quantity) {
+        inventory.restock(code, quantity);
+    }
+
     public void selectItem(String code) {
         currentVendingMachineState.selectItem(code);
     }
