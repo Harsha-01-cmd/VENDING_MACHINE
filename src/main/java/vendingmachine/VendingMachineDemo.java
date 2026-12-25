@@ -10,6 +10,7 @@ public class VendingMachineDemo {
         vendingMachine.addItem("A1", "Coke", 25, 3);
         vendingMachine.addItem("A2", "Pepsi", 25, 2);
         vendingMachine.addItem("B1", "Water", 10, 5);
+        System.out.println("Initial Coke stock: " + vendingMachine.getInventory().getStock("A1"));
 
         // Select a product
         System.out.println("\n--- Step 1: Select an item ---");
